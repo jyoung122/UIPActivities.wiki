@@ -6,7 +6,6 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
-  
     <title>Mermaid Quick Test Page</title>
     <script>
             var config = {
@@ -47,16 +46,13 @@
             letter-spacing: 4px;
             border-radius: 0;
             }
-
             .navbar li a, .navbar .navbar-brand {
             color: #fff !important;
             }
-
             .navbar-nav li a:hover, .navbar-nav li.active a {
             color: #f4511e !important;
             background-color: #fff !important;
             }
-
             .navbar-default .navbar-toggle {
             border-color: transparent;
             color: #fff !important;
@@ -73,7 +69,6 @@
 </head>
 <body>
     <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
-
     <nav id="noprint" class="navbar navbar-default navbar-fixed-top">
     <div class="container">
         <div class="navbar-header">
@@ -96,14 +91,12 @@
                     <li><a href="#">Page 1-3</a></li>
                  </ul>
             </li>
-
             <li><a href="#pricing">PRICING</a></li>
             <li><a href="#contact">CONTACT</a></li>
         </ul>
         </div>
     </div>
     </nav>
-  
     <div class="container-fluid p-5 bg-primary text-white text-center" >
         <h1>Process Name</h1>
         <p>Process description - blablabla</p>
